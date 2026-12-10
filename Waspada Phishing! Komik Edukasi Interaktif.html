@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Waspada Phishing! Komik Edukasi Interaktif</title>
+<meta name="claude:search" content="Komik digital interaktif tentang mengenali phishing untuk siswa SMP kelas VIII. Pembaca mengikuti Rani dan Dimas dalam 5 panel, mengklik ciri pesan penipuan, memilih tindakan aman, lalu mengerjakan kuis 5 soal dan refleksi. Bergaya komik pop dengan garis tebal dan balon kata. Mirip komik webtoon edukasi atau kuis keamanan digital.">
+<style>
+:root{--bg:#fff3c4;--ink:#1d1b2e;--paper:#fffdf6;--red:#e63946;--blue:#2a6fdb;--sun:#ffc233;--mint:#2bb673;--card:#fff;--dot:rgba(29,27,46,.12);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1a2e;--ink:#f4efe0;--paper:#2a2840;--card:#33304d;--dot:rgba(255,255,255,.08)}}
+:root[data-theme="dark"]{--bg:#1b1a2e;--ink:#f4efe0;--paper:#2a2840;--card:#33304d;--dot:rgba(255,255,255,.08)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1.5px,transparent 1.6px) 0 0/14px 14px;color:var(--ink);font:17px/1.55 "Nunito",system-ui,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:20px 16px 60px}
+h1,h2,.t{font-family:"Bangers","Impact",sans-serif;letter-spacing:.04em;font-weight:400;margin:0}
+.hero{text-align:center;padding:18px 0 8px}
+.hero h1{font-size:clamp(46px,13vw,84px);line-height:.95;color:var(--red);text-shadow:4px 4px 0 var(--ink);-webkit-text-stroke:2px var(--ink)}
+.hero p{margin:12px auto 0;max-width:34em}
+.tag{display:inline-block;background:var(--sun);color:#1d1b2e;border:3px solid var(--ink);padding:2px 12px;border-radius:6px;font-weight:800;transform:rotate(-2deg)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);border:3px solid var(--ink);border-radius:10px;margin:16px 0;padding:6px 12px;display:flex;gap:10px;align-items:center;font-weight:800;font-size:14px}
+.bar i{flex:1;height:12px;border:2px solid var(--ink);border-radius:8px;overflow:hidden;background:var(--card)}
+.bar b{display:block;height:100%;width:0;background:var(--mint);transition:width .4s}
+.panel{background:var(--paper);border:4px solid var(--ink);border-radius:6px;box-shadow:8px 8px 0 var(--ink);margin:30px 0;position:relative;overflow:hidden}
+.panel .no{position:absolute;left:0;top:0;z-index:2;background:var(--sun);color:#1d1b2e;border:0 solid var(--ink);border-width:0 4px 4px 0;padding:2px 14px;font-family:"Bangers",sans-serif;font-size:22px}
+.scene svg{display:block;width:100%;height:auto;border-bottom:4px solid var(--ink)}
+.body{padding:16px}
+.cap{background:var(--sun);color:#1d1b2e;border:3px solid var(--ink);padding:6px 12px;font-weight:700;margin-bottom:14px;font-size:15px}
+.say{display:flex;gap:10px;margin:12px 0;align-items:flex-start}
+.say.r{flex-direction:row-reverse}
+.av{flex:none;width:44px;height:44px;border-radius:50%;border:3px solid var(--ink);display:grid;place-items:center;font-family:"Bangers",sans-serif;font-size:20px;color:#fff}
+.bub{position:relative;background:#fff;color:#1d1b2e;border:3px solid var(--ink);border-radius:18px;padding:8px 14px;max-width:86%}
+.say:not(.r) .bub::before,.say.r .bub::before{content:"";position:absolute;top:14px;width:14px;height:14px;background:#fff;border:3px solid var(--ink);border-width:0 0 3px 3px;transform:rotate(45deg)}
+.say:not(.r) .bub::before{left:-9px}
+.say.r .bub::before{right:-9px;transform:rotate(-135deg)}
+.act{background:var(--card);border:3px dashed var(--ink);border-radius:12px;padding:14px;margin-top:16px}
+.act h2{font-size:26px;color:var(--blue)}
+:root[data-theme="dark"] .act h2{color:#8ab4ff}
+.sms{background:#fff;color:#1d1b2e;border:3px solid var(--ink);border-radius:14px;padding:12px;margin:10px 0;font-size:16px;line-height:2}
+.clue{all:unset;cursor:pointer;background:#e8ecff;border-bottom:3px dotted var(--blue);padding:1px 3px;border-radius:4px}
+.clue:hover,.clue:focus-visible{background:#ffe9a8;outline:3px solid var(--ink)}
+.clue.on{background:var(--red);color:#fff;border-bottom-color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{border:2px solid var(--ink);border-radius:20px;padding:2px 10px;font-size:14px;font-weight:700;background:var(--card);opacity:.45}
+.chip.on{background:var(--mint);color:#fff;opacity:1}
+button.opt,button.go{font:inherit;font-weight:800;cursor:pointer;color:#1d1b2e;background:#fff;border:3px solid var(--ink);border-radius:10px;padding:9px 14px;margin:5px 0;display:block;width:100%;text-align:left;box-shadow:3px 3px 0 var(--ink)}
+button.opt:hover:not(:disabled),button.go:hover{transform:translate(-1px,-1px)}
+button.opt:focus-visible,button.go:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+button.go{background:var(--red);color:#fff;text-align:center;width:auto;margin:14px auto 0;font-family:"Bangers",sans-serif;font-size:24px;letter-spacing:.05em;padding:8px 26px}
+button.opt.ok{background:var(--mint);color:#fff}
+button.opt.bad{background:var(--red);color:#fff}
+.fb{margin-top:10px;padding:10px 12px;border-left:6px solid var(--blue);background:var(--paper);border-radius:6px;font-weight:600}
+.fb.ok{border-color:var(--mint)}.fb.bad{border-color:var(--red)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0}
+.steps div{background:#fff;color:#1d1b2e;border:3px solid var(--ink);border-radius:10px;padding:8px;text-align:center;font-size:14px}
+.steps b{display:block;font-family:"Bangers",sans-serif;font-size:24px;color:var(--red);font-weight:400}
+.eval{background:var(--paper);border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink);border-radius:6px;padding:18px;margin:34px 0}
+.eval h2{font-size:38px;color:var(--red)}
+.score{font-family:"Bangers",sans-serif;font-size:64px;line-height:1;color:var(--mint)}
+textarea{width:100%;min-height:90px;font:inherit;border:3px solid var(--ink);border-radius:10px;padding:10px;background:#fff;color:#1d1b2e}
+.hide{display:none}
+footer{text-align:center;font-size:13px;opacity:.8;margin-top:30px}
+@media(max-width:480px){body{font-size:16px}.steps{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;700;800&display=swap">
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<span class="tag">Komik Edukasi Interaktif · Informatika SMP Kelas VIII</span>
+<h1>WASPADA PHISHING!</h1>
+<p>Ikuti Rani dan Dimas dalam 5 panel. Klik, pilih, dan jawab untuk mengenali pesan penipuan digital.</p>
+</header>
+<div class="bar" role="status"><span id="pl">Panel 0/5</span><i><b id="pb"></b></i><span id="ps">0 poin</span></div>
+<main id="comic"></main>
+<section class="eval hide" id="eval" aria-live="polite"></section>
+<footer>Komik Digital Interaktif · Kelompok 3 · Media Pembelajaran Interaktif · Pendidikan Teknologi Informasi</footer>
+</div>
+<script>
+const $=(s,e=document)=>e.querySelector(s);
+let pts=0,done=new Set();
+function upd(){$('#pl').textContent='Panel '+done.size+'/5';$('#pb').style.width=done.size*20+'%';$('#ps').textContent=pts+' poin'}
+function head(x,y,skin,hair,m,girl){
+ const h=girl?`<path d="M${x-30} ${y} a30 32 0 0 1 60 0 v34 h-12 v-26 h-36 v26 h-12z" fill="${hair}" stroke="#1d1b2e" stroke-width="4"/>`:`<path d="M${x-31} ${y+4} a31 30 0 0 1 62 0 q-30-16-62 0z" fill="${hair}" stroke="#1d1b2e" stroke-width="4"/>`;
+ return `<circle cx="${x}" cy="${y+8}" r="28" fill="${skin}" stroke="#1d1b2e" stroke-width="4"/>${h}<circle cx="${x-10}" cy="${y+8}" r="3.5" fill="#1d1b2e"/><circle cx="${x+10}" cy="${y+8}" r="3.5" fill="#1d1b2e"/><path d="${m}" fill="none" stroke="#1d1b2e" stroke-width="3.5" stroke-linecap="round"/>`}
+const M={sm:x=>`M${x-9} 28 q9 10 18 0`,op:x=>`M${x-6} 30 q6 9 12 0z`,fl:x=>`M${x-8} 32 h16`,wr:x=>`M${x-9} 33 q9-9 18 0`};
+function body(x,y,c){return `<rect x="${x-26}" y="${y+38}" width="52" height="62" rx="14" fill="${c}" stroke="#1d1b2e" stroke-width="4"/>`}
+function svg(bg,inner){return `<svg viewBox="0 0 600 260" role="img" aria-hidden="true"><rect width="600" height="260" fill="${bg}"/><circle cx="60" cy="40" r="60" fill="#fff" opacity=".18"/><circle cx="560" cy="230" r="80" fill="#fff" opacity=".15"/><rect y="215" width="600" height="45" fill="#1d1b2e" opacity=".14"/>${inner}</svg>`}
+function phone(x,y,txt,col){return `<g><rect x="${x}" y="${y}" width="70" height="116" rx="10" fill="#1d1b2e"/><rect x="${x+5}" y="${y+8}" width="60" height="100" rx="5" fill="${col||'#fff'}"/>${txt}</g>`}
+const R=(x,y,m)=>body(x,y,'#e63946')+head(x,y,'#f3c9a0','#2b1d1a',M[m](x),1)+`<rect x="${x-50}" y="${y+60}" width="26" height="9" rx="4" fill="#f3c9a0" stroke="#1d1b2e" stroke-width="3"/>`;
+const D=(x,y,m)=>body(x,y,'#2a6fdb')+head(x,y,'#d9a27a','#1d1b2e',M[m](x),0);
+const scenes=[
+ svg('#bfe3ff',R(170,80,'op')+phone(215,115,`<rect x="${225}" y="132" width="50" height="34" rx="4" fill="#ffe9a8"/><text x="250" y="154" font-size="13" text-anchor="middle" font-weight="900">🎁 !!</text>`)+`<g transform="rotate(-6 440 90)"><rect x="330" y="30" width="230" height="110" rx="14" fill="#fff" stroke="#1d1b2e" stroke-width="4"/><text x="445" y="62" font-family="Bangers,Impact" font-size="26" text-anchor="middle" fill="#e63946">SELAMAT! ANDA MENANG</text><text x="445" y="92" font-family="Bangers,Impact" font-size="34" text-anchor="middle">Rp50.000.000!!</text><text x="445" y="120" font-size="14" text-anchor="middle" font-weight="800">klik tautan sekarang</text></g>`),
+ svg('#ffd6d6',R(160,80,'wr')+D(440,80,'op')+phone(215,115,`<rect x="224" y="130" width="52" height="8" fill="#e63946"/><rect x="224" y="144" width="40" height="6" fill="#999"/><rect x="224" y="156" width="46" height="6" fill="#999"/>`)+`<text x="300" y="60" font-family="Bangers,Impact" font-size="52" text-anchor="middle" fill="#e63946" stroke="#1d1b2e" stroke-width="2">HMM...?</text>`),
+ svg('#fff0b3',R(170,80,'op')+`<path d="M245 150 l12 38 l8-14 l15 6z" fill="#fff" stroke="#1d1b2e" stroke-width="3"/>`+phone(215,115,`<rect x="224" y="136" width="52" height="22" rx="4" fill="#2a6fdb"/><text x="250" y="151" font-size="9" fill="#fff" text-anchor="middle" font-weight="900">KLAIM</text>`)+`<text x="440" y="90" font-family="Bangers,Impact" font-size="70" fill="#e63946" stroke="#1d1b2e" stroke-width="2" text-anchor="middle">TUNGGU!</text><text x="440" y="130" font-size="42" text-anchor="middle">⏱️</text>`),
+ svg('#c9f2dc',D(160,80,'sm')+R(440,80,'sm')+`<g><rect x="230" y="30" width="140" height="110" rx="10" fill="#fff" stroke="#1d1b2e" stroke-width="4"/><text x="300" y="64" font-family="Bangers,Impact" font-size="26" text-anchor="middle" fill="#e63946">BERHENTI</text><text x="300" y="92" font-family="Bangers,Impact" font-size="26" text-anchor="middle" fill="#2a6fdb">PERIKSA</text><text x="300" y="120" font-family="Bangers,Impact" font-size="26" text-anchor="middle" fill="#2bb673">LAPORKAN</text></g>`),
+ svg('#e4d4ff',R(150,80,'sm')+D(300,80,'sm')+`<circle cx="450" cy="85" r="26" fill="#f3c9a0" stroke="#1d1b2e" stroke-width="4"/><circle cx="520" cy="95" r="26" fill="#d9a27a" stroke="#1d1b2e" stroke-width="4"/><text x="300" y="38" font-family="Bangers,Impact" font-size="46" text-anchor="middle" fill="#2bb673" stroke="#1d1b2e" stroke-width="2">KELAS AMAN!</text><text x="400" y="190" font-size="40">🛡️ ✅</text>`)
+];
+const say=(w,t,r)=>`<div class="say ${r?'r':''}"><div class="av" style="background:${w=='R'?'#e63946':'#2a6fdb'}">${w}</div><div class="bub">${t}</div></div>`;
+const P=[
+ {cap:'Sore hari, sepulang sekolah.',b:say('R','Wah! Ada SMS masuk dari nomor tidak dikenal. Katanya aku <b>menang Rp50 juta</b>! Aku tidak pernah ikut undian...')+say('R','Tapi kalau benar, aku bisa traktir satu kelas. Hmm, Dimas pasti tahu.'),act:`<div class="act"><h2>Aktivitas 0: Tebak dulu</h2><p>Menurutmu, apakah pesan ini bisa dipercaya?</p><div id="a0"></div></div>`},
+ {cap:'Rani menunjukkan pesan itu kepada Dimas.',b:say('D','Tunggu, Ran. Pesan seperti ini namanya <b>phishing</b>: penipu memancing kita memberi data pribadi. Coba cari <b>4 ciri</b> yang janggal.',1)+say('R','Ayo, bantu aku mencarinya!'),act:`<div class="act"><h2>Aktivitas 1: Temukan 4 ciri phishing</h2><p>Klik bagian pesan yang mencurigakan.</p><div class="sms"><span class="clue" tabindex="0" role="button" data-k="0">Pengirim: 0812-xxxx-999</span><br>SELAMAT! Anda <button class="clue" data-k="1">menang hadiah Rp50.000.000</button>. Segera klik <button class="clue" data-k="2">http://bank-hadiah.xyz/klaim</button> dan <button class="clue" data-k="3">kirim PIN &amp; OTP dalam 1 jam</button>, atau hadiah hangus!</div><div class="chips" id="chips"><span class="chip">Pengirim tak dikenal</span><span class="chip">Hadiah tak masuk akal</span><span class="chip">Tautan palsu</span><span class="chip">Minta data rahasia + mendesak</span></div><div class="fb" id="f1">Temukan semua ciri untuk lanjut.</div></div>`},
+ {cap:'Jempol Rani sudah di atas tautan...',b:say('R','Sedikit lagi aku klik "Klaim"! Menurutmu aku harus bagaimana?',1)+say('D','Pikir dulu, Ran. Tindakan mana yang paling aman?'),act:`<div class="act"><h2>Aktivitas 2: Pilih tindakan Rani</h2><div id="a2"></div><div class="fb" id="f2" hidden></div></div>`},
+ {cap:'Dimas mengajarkan jurus anti-phishing.',b:say('D','Ingat tiga jurus ini ya, Ran:')+`<div class="steps"><div><b>1 Berhenti</b>Jangan klik tautan dan jangan balas.</div><div><b>2 Periksa</b>Cek lewat aplikasi atau situs resmi.</div><div><b>3 Laporkan</b>Blokir nomor, lapor ke guru atau orang tua.</div></div>`+say('R','Siap! PIN dan OTP itu <b>rahasia</b>, tidak boleh diberikan ke siapa pun.',1),act:`<div class="act"><h2>Aktivitas 3: Cocokkan jurus</h2><p>Kamu menerima email "akun diblokir, klik untuk memulihkan". Jurus <b>pertama</b> yang kamu lakukan?</p><div id="a3"></div><div class="fb" id="f3" hidden></div></div>`},
+ {cap:'Keesokan harinya di sekolah.',b:say('R','Teman-teman, kemarin aku hampir tertipu phishing! Ini cara mengenalinya...')+say('D','Dan sekarang kelas kita jadi <b>pasukan waspada digital</b>!',1),act:`<div class="act"><h2>Misi selesai!</h2><p>Kamu sudah membantu Rani. Saatnya menguji pemahamanmu.</p><button class="go" id="start">MULAI EVALUASI</button></div>`}
+];
+const out=P.map((p,i)=>`<article class="panel" id="p${i+1}"><span class="no">PANEL ${i+1}</span><div class="scene">${scenes[i]}</div><div class="body"><div class="cap">${p.cap}</div>${p.b}${p.act}</div></article>`);
+$('#comic').innerHTML=out.join('');
+function mark(i){if(!done.has(i)){done.add(i);upd()}}
+function choose(id,fid,opts,onpick){const box=$(id);opts.forEach(o=>{const b=document.createElement('button');b.className='opt';b.textContent=o[0];b.onclick=()=>{const f=$(fid);f.hidden=false;f.className='fb '+(o[1]?'ok':'bad');f.textContent=o[2];if(o[1]){b.classList.add('ok');[...box.children].forEach(x=>x.disabled=true);onpick(true)}else{b.classList.add('bad');b.disabled=true;onpick(false)}};box.appendChild(b)})}
+let t0=0;
+choose('#a0','#f0',[],()=>{});
+(function(){const f=document.createElement('div');f.className='fb';f.id='f0r';f.hidden=true;$('#a0').after(f);
+ [['Percaya, langsung klik',0,'Belum tepat. Hadiah yang tidak pernah kamu ikuti hampir pasti jebakan. Lanjut baca panel berikutnya.'],['Curiga dan mau memeriksa dulu',1,'Bagus! Curiga itu langkah awal yang tepat. Mari kita cari buktinya.']].forEach(o=>{const b=document.createElement('button');b.className='opt';b.textContent=o[0];b.onclick=()=>{f.hidden=false;f.className='fb '+(o[1]?'ok':'bad');f.textContent=o[2];b.classList.add(o[1]?'ok':'bad');if(o[1]){pts+=5;[...$('#a0').children].forEach(x=>x.disabled=true)}mark(1);upd()};$('#a0').appendChild(b)})})();
+const found=new Set(),why=['Pengirim tidak dikenal dan nomor tidak resmi.','Hadiah besar tanpa ikut undian itu tidak masuk akal.','Alamat tautan asal-asalan, bukan situs resmi bank.','Layanan resmi tidak pernah meminta PIN/OTP, dan penipu suka mendesak.'];
+document.querySelectorAll('.clue').forEach(c=>{const h=()=>{const k=+c.dataset.k;if(found.has(k))return;found.add(k);c.classList.add('on');$('#chips').children[k].classList.add('on');pts+=5;$('#f1').className='fb ok';$('#f1').textContent=why[k]+(found.size==4?' Hebat, 4 ciri ditemukan!':'');if(found.size==4)mark(2);upd()};c.onclick=h;c.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();h()}}});
+let tries2=0;
+choose('#a2','#f2',[['Klik tautan untuk melihat hadiahnya',0,'Berbahaya! Sekali klik, kamu bisa dibawa ke situs palsu atau malware.'],['Kirim PIN dan OTP agar hadiah cair',0,'Jangan! PIN dan OTP adalah kunci akunmu. Penipu bisa menguras saldo.'],['Jangan klik. Hapus pesan, blokir nomor, dan beri tahu orang tua atau guru',1,'Tepat sekali! Itulah tindakan paling aman. +10 poin.'],['Teruskan ke teman supaya mereka ikut menang',0,'Jangan! Itu menyebarkan jebakan ke orang lain.']],ok=>{if(ok){pts+=10;mark(3);upd()}});
+choose('#a3','#f3',[['Klik tombol "Pulihkan akun" di email itu',0,'Itu persis yang diinginkan penipu.'],['Berhenti, lalu cek akun lewat aplikasi atau situs resmi',1,'Benar! Berhenti dan periksa lewat jalur resmi. +10 poin.'],['Balas email dan tanya nomor akunnya',0,'Membalas bisa memberi penipu informasi dan tanda bahwa akunmu aktif.']],ok=>{if(ok){pts+=10;mark(4);upd()}});
+$('#start').onclick=()=>{mark(5);const e=$('#eval');e.classList.remove('hide');e.scrollIntoView();quiz()};
+const Q=[
+['Apa yang dimaksud dengan phishing?',['Virus yang merusak perangkat keras','Upaya menipu agar korban memberi data pribadi','Aplikasi untuk membuat komik','Iklan resmi dari bank'],1,'Phishing adalah penipuan yang memancing korban menyerahkan data atau uang.'],
+['Mana ciri pesan phishing?',['Menyapa dengan nama lengkapmu dari situs resmi','Tawaran hadiah besar dengan tautan aneh dan batas waktu','Pemberitahuan dari aplikasi resmi yang kamu pasang','Pesan dari guru yang kamu kenal'],1,'Hadiah mustahil, tautan aneh, dan desakan waktu adalah ciri umum phishing.'],
+['Kamu diminta mengirim kode OTP lewat chat. Sebaiknya?',['Kirim agar cepat selesai','Kirim ke teman dulu untuk dicek','Jangan kirim ke siapa pun','Kirim setengahnya saja'],2,'OTP bersifat rahasia dan tidak boleh dibagikan kepada siapa pun.'],
+['Langkah pertama saat menerima pesan mencurigakan?',['Berhenti, jangan klik tautannya','Klik untuk memastikan','Balas dengan marah','Bagikan ke grup kelas'],0,'Berhenti dulu. Jangan klik dan jangan balas.'],
+['Cara memeriksa kebenaran pesan dari bank?',['Klik tautan di pesan itu','Telepon nomor yang tertera di pesan','Buka aplikasi atau situs resmi yang kamu ketik sendiri','Tanya orang yang mengirim pesan'],2,'Periksa lewat jalur resmi yang kamu buka sendiri, bukan dari tautan pesan.']
+];
+let qi=0,qs=0;
+function quiz(){const e=$('#eval');if(qi>=Q.length)return result();const q=Q[qi];
+ e.innerHTML=`<h2>EVALUASI · Soal ${qi+1}/5</h2><p><b>${q[0]}</b></p><div id="qo"></div><div class="fb" id="qf" hidden></div><button class="go hide" id="nx">${qi==4?'LIHAT HASIL':'SOAL BERIKUTNYA'}</button>`;
+ q[1].forEach((t,i)=>{const b=document.createElement('button');b.className='opt';b.textContent=String.fromCharCode(65+i)+'. '+t;b.onclick=()=>{const ok=i==q[2];[...$('#qo').children].forEach((x,j)=>{x.disabled=true;if(j==q[2])x.classList.add('ok')});if(!ok)b.classList.add('bad');else qs++;const f=$('#qf');f.hidden=false;f.className='fb '+(ok?'ok':'bad');f.textContent=(ok?'Benar! ':'Belum tepat. ')+q[3];$('#nx').classList.remove('hide')};$('#qo').appendChild(b)});
+ $('#nx').onclick=()=>{qi++;quiz()}}
+function result(){const s=qs*20,m=s==100?'Luar biasa! Kamu siap jadi pahlawan anti-phishing.':s>=60?'Bagus! Baca ulang panel yang masih membingungkan.':'Ayo coba lagi. Baca ulang panel 2 sampai 4, lalu ulangi kuis.';
+ $('#eval').innerHTML=`<h2>HASIL EVALUASI</h2><div class="score">${s}</div><p><b>${qs} dari 5 soal benar.</b> ${m}<br>Poin aktivitas komik: ${pts}.</p><h2 style="font-size:28px;color:var(--blue)">Refleksi</h2><p>Tuliskan satu hal baru yang kamu pelajari dan satu kebiasaan aman yang akan kamu lakukan.</p><textarea aria-label="Refleksi"></textarea><button class="go" id="rt">ULANGI KUIS</button>`;
+ $('#rt').onclick=()=>{qi=0;qs=0;quiz()}}
+upd();
+</script>
+</body>
+</html>
